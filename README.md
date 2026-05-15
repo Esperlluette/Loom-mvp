@@ -1,5 +1,6 @@
 # Loom - mvp
-> This is only the MVP, this project will be rewritten
+> This is only the MVP, this project will be rewritten.
+
 A domain-agnostic data collection and graph modeling platform. Connect any data source, map it to an ontology, store it in a graph database — with zero domain-specific code in the core engine.
 
 Inspired by Palantir Foundry's ontology-first paradigm, built for individuals and homelabs.
